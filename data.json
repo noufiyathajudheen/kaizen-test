@@ -1,0 +1,44 @@
+{
+  "treatments": [
+    {
+      "id": 1,
+      "name": "Root Canal Treatment"
+    },
+    {
+      "id": 2,
+      "name": "Chemotherapy Session"
+    },
+    {
+      "id": 3,
+      "name": "Physiotherapy"
+    },
+    {
+      "id": 4,
+      "name": "Cataract Surgery"
+    },
+    {
+      "id": 5,
+      "name": "Cardiac Bypass Surgery"
+    },
+    {
+      "id": 6,
+      "name": "Knee Replacement Surgery"
+    },
+    {
+      "id": 7,
+      "name": "Appendectomy"
+    },
+    {
+      "id": 8,
+      "name": "Dialysis Session"
+    },
+    {
+      "id": 9,
+      "name": "LASIK Eye Surgery"
+    },
+    {
+      "id": 10,
+      "name": "Gallbladder Removal"
+    }
+  ]
+}
